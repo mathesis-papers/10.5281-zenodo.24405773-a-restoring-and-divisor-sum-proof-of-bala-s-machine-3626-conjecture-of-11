@@ -43,6 +43,8 @@ Original authors are listed above. Formalization contributors and attribution ar
 
 [中文阅读](https://papers.trureturing.org/bala-machine3626-exact-halting-time/bala-machine3626-exact-halting-time/zh/) · [Read in English](https://papers.trureturing.org/bala-machine3626-exact-halting-time/bala-machine3626-exact-halting-time/en/)
 
+[Proof contributions · 证明贡献](docs/layer-mathesis/CONTRIBUTE.md) · [Mathesis task pool · 总任务榜](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations?view=list)
+
 [Slides](https://papers.trureturing.org/bala-machine3626-exact-halting-time/bala-machine3626-exact-halting-time/slides/) ([sources](books/bala-machine3626-exact-halting-time/slides/)) · [Videos](https://papers.trureturing.org/bala-machine3626-exact-halting-time/bala-machine3626-exact-halting-time/films/) ([sources](books/bala-machine3626-exact-halting-time/films/))
 
 These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/bala-machine3626-exact-halting-time/mathesis-materials.json).
