@@ -41,15 +41,15 @@ Mathesis aggregates paper targets and existing shared requests in one task pool 
 
 ## Reading and materials
 
-[Paper site](https://papers.trureturing.org/bala-machine3626-exact-halting-time/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
+[Paper site](https://papers.trureturing.org/10.5281-zenodo.24405773-a-restoring-and-divisor-sum-proof-of-bala-s-machine-3626-conjecture-of-11/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
 
-[中文阅读](https://papers.trureturing.org/bala-machine3626-exact-halting-time/bala-machine3626-exact-halting-time/zh/) · [Read in English](https://papers.trureturing.org/bala-machine3626-exact-halting-time/bala-machine3626-exact-halting-time/en/)
+[中文阅读](https://papers.trureturing.org/10.5281-zenodo.24405773-a-restoring-and-divisor-sum-proof-of-bala-s-machine-3626-conjecture-of-11/bala-machine3626-exact-halting-time/zh/) · [Read in English](https://papers.trureturing.org/10.5281-zenodo.24405773-a-restoring-and-divisor-sum-proof-of-bala-s-machine-3626-conjecture-of-11/bala-machine3626-exact-halting-time/en/)
 
 [Proof contributions · 证明贡献](docs/layer-mathesis/CONTRIBUTE.md) · [Mathesis task pool · 总任务榜](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations?view=list)
 
-[Slides](https://papers.trureturing.org/bala-machine3626-exact-halting-time/bala-machine3626-exact-halting-time/slides/) ([sources](books/bala-machine3626-exact-halting-time/slides/)) · [Videos](https://papers.trureturing.org/bala-machine3626-exact-halting-time/bala-machine3626-exact-halting-time/films/) ([sources](books/bala-machine3626-exact-halting-time/films/))
+[Slides](https://papers.trureturing.org/10.5281-zenodo.24405773-a-restoring-and-divisor-sum-proof-of-bala-s-machine-3626-conjecture-of-11/bala-machine3626-exact-halting-time/slides/) ([sources](books/bala-machine3626-exact-halting-time/slides/)) · [Videos](https://papers.trureturing.org/10.5281-zenodo.24405773-a-restoring-and-divisor-sum-proof-of-bala-s-machine-3626-conjecture-of-11/bala-machine3626-exact-halting-time/films/) ([sources](books/bala-machine3626-exact-halting-time/films/))
 
-These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/bala-machine3626-exact-halting-time/mathesis-materials.json).
+These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/10.5281-zenodo.24405773-a-restoring-and-divisor-sum-proof-of-bala-s-machine-3626-conjecture-of-11/mathesis-materials.json).
 
 ## Book and formalization
 
